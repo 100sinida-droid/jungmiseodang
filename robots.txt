@@ -1,0 +1,33 @@
+# 정미서당 丁未書堂 — robots.txt (2027-01-01)
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# 생성형 AI 검색·인용 크롤러 허용 (GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://100sinida-droid.github.io/jungmiseodang/sitemap.xml
